@@ -1,4 +1,4 @@
-#### 1、SDK初始化
+# 1、SDK初始化
 
 ⚠️注意 ：初始化sdk前，必须先调用用[flutter_unionad](https://github.com/gstory0404/flutter_unionad)的初始化方法，不然无法加载广告
 
@@ -14,27 +14,27 @@ await PangrowthVideo.registerVideo(
     );
 ```
 
-#### 2、打开沉浸式小视频
+# 2、打开沉浸式小视频
 ```dart
 await PangrowthVideo.openDrawVideoFull();
 ```
 
-#### 3、打开宫格小视频
+# 3、打开宫格小视频
 ```dart
 await PangrowthVideo.openGridVideo();
 ```
 
-#### 4、打开新闻 多列表
+# 4、打开新闻 多列表
 ```dart
 await PangrowthVideo.openNewsTabs();
 ```
 
-#### 5、打开新闻 单列表
+# 5、打开新闻 单列表
 ```dart
 await PangrowthVideo.openNewsTabOne();
 ```
 
-#### 6、沉浸小视频view
+# 6、沉浸小视频view
 ⚠️只支持ios
 ```dart
 PangrowthVideo.drawVideoFullView(
@@ -43,7 +43,7 @@ PangrowthVideo.drawVideoFullView(
       ),
 ```
 
-#### 7、宫格小视频view
+# 7、宫格小视频view
 ⚠️只支持ios
 ```dart
 PangrowthVideo.gridVideoView(
@@ -52,7 +52,7 @@ PangrowthVideo.gridVideoView(
       ),
 ```
 
-#### 8、新闻多列表view
+# 8、新闻多列表view
 ⚠️只支持ios
 ```dart
 PangrowthVideo.newsTabsView(
@@ -61,7 +61,7 @@ PangrowthVideo.newsTabsView(
       ),
 ```
 
-#### 9、新闻单列表view
+# 9、新闻单列表view
 ⚠️只支持ios
 ```dart
 PangrowthVideo.newsTabOneView(
@@ -70,7 +70,7 @@ PangrowthVideo.newsTabOneView(
       ),
 ```
 
-#### 10、视频组件-Banner
+# 10、视频组件-Banner
 ```dart
 PangrowthVideo.videoBannerView(
               viewWidth: 300,//宽
@@ -78,7 +78,7 @@ PangrowthVideo.videoBannerView(
             ),
 ```
 
-#### 11、视频组件-文字链
+# 11、视频组件-文字链
 ```dart
 PangrowthVideo.videoTextChainView(
               viewWidth: 300,//宽
@@ -86,7 +86,7 @@ PangrowthVideo.videoTextChainView(
             ),
 ```
 
-#### 12、视频组件-气泡
+# 12、视频组件-气泡
 ```dart
 PangrowthVideo.videoBubbleView(
               viewWidth: 300,//宽
@@ -94,7 +94,7 @@ PangrowthVideo.videoBubbleView(
             ),
 ```
 
-#### 13、视频卡片-单视频
+# 13、视频卡片-单视频
 ```dart
 PangrowthVideo.videoSingleCardView(
               viewWidth: 300,//宽
@@ -102,7 +102,7 @@ PangrowthVideo.videoSingleCardView(
             ),
 ```
 
-#### 14、视频卡片-单信息流
+# 14、视频卡片-单信息流
 ```dart
 PangrowthVideo.videoNewsSingleCardView(
               viewWidth: 300,//宽
@@ -110,7 +110,7 @@ PangrowthVideo.videoNewsSingleCardView(
             ),
 ```
 
-#### 15、视频卡片-列表
+# 15、视频卡片-列表
 ```dart
 PangrowthVideo.videoCardView(
               viewWidth: 400,//宽
